@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Site uptime checkers/Site uptime checkers.vdproj" Type="Installer" />
+  <Project Path="SiteUpTimeChecker/SiteUpTimeChecker.csproj" Id="5372545a-60f0-4c7c-93fd-f8c99fe3d302" />
+</Solution>
